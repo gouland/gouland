@@ -25,7 +25,7 @@
 
 I'm a Biostatistician and technology enthusiast interested in building practical solutions at the intersection of **data, software, systems, automation, and artificial intelligence**.
 
-My background in biostatistics gives me a strong foundation in statistical thinking, research, and problem solving, while my technical work has expanded into application development, business intelligence, workflow automation, and systems analysis.
+My background in biostatistics gives me a strong foundation in statistical thinking, research, and problem solving, while my technical work has expanded into application development, business intelligence, workflow automation, and systems analysis and Data Science.
 
 I enjoy taking a problem from an initial idea, understanding how the pieces fit together, building a solution, and turning it into something people can actually use.
 
